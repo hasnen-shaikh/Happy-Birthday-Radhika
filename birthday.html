@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Radhika ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+overflow:hidden;
+height:100vh;
+background:linear-gradient(135deg,#ff6fa5,#ffb6c1,#ffd6e8);
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.container{
+text-align:center;
+z-index:10;
+}
+
+h1{
+font-size:55px;
+color:#fff;
+text-shadow:0 0 20px hotpink;
+animation:glow 2s infinite alternate;
+}
+
+p{
+font-size:22px;
+color:white;
+margin-top:15px;
+}
+
+@keyframes glow{
+
+from{
+text-shadow:0 0 10px hotpink;
+}
+
+to{
+text-shadow:0 0 35px white;
+}
+
+}
+
+.balloon{
+
+position:absolute;
+bottom:-150px;
+width:70px;
+height:90px;
+border-radius:50%;
+opacity:.8;
+animation:float 10s linear infinite;
+
+}
+
+.red{
+background:#ff4d6d;
+left:8%;
+animation-delay:0s;
+}
+
+.blue{
+background:#4da6ff;
+left:30%;
+animation-delay:2s;
+}
+
+.yellow{
+background:#ffd93d;
+left:55%;
+animation-delay:4s;
+}
+
+.green{
+background:#66ff99;
+left:80%;
+animation-delay:6s;
+}
+
+.balloon::after{
+content:'';
+position:absolute;
+width:2px;
+height:80px;
+background:white;
+left:34px;
+top:90px;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+100%{
+transform:translateY(-120vh);
+}
+
+}
+
+.heart{
+
+position:absolute;
+color:red;
+font-size:25px;
+animation:heartFloat 7s linear infinite;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+
+}
+.cake{
+font-size:90px;
+margin:25px 0;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+}
+
+.buttons{
+margin-top:20px;
+}
+
+button{
+padding:14px 30px;
+font-size:20px;
+border:none;
+border-radius:30px;
+margin:10px;
+cursor:pointer;
+}
+
+#yes{
+background:#ff2d75;
+color:white;
+}
+
+#no{
+background:#555;
+color:white;
+position:relative;
+}
+
+#message{
+margin-top:25px;
+font-size:28px;
+color:white;
+font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎂 Happy Birthday Radhika ❤️</h1>
+
+<p>May your smile always shine brighter than the stars. ✨</p>
+<div class="cake">🎂</div>
+
+<div class="buttons">
+<button id="yes">💖 Yes</button>
+<button id="no">🙈 No</button>
+</div>
+
+<div id="message"></div>
+</div>
+
+<div class="balloon red"></div>
+<div class="balloon blue"></div>
+<div class="balloon yellow"></div>
+<div class="balloon green"></div>
+
+<script>
+
+setInterval(()=>{
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(20+Math.random()*30)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},7000);
+
+},400);
+
+// 👇 YAHAN PASTE KARO
+
+const yes=document.getElementById("yes");
+const no=document.getElementById("no");
+const msg=document.getElementById("message");
+
+no.addEventListener("mouseover",()=>{
+no.style.position="absolute";
+no.style.left=Math.random()*(window.innerWidth-120)+"px";
+no.style.top=Math.random()*(window.innerHeight-80)+"px";
+});
+
+yes.addEventListener("click",()=>{
+msg.innerHTML="🎉 Happy Birthday Radhika ❤️<br>Wishing you endless happiness, smiles and success! 🌹";
+});
+
+// 👆 PASTE YAHAN TAK
+
+
+</script>
+
+</body>
+</html>
